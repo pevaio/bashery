@@ -1,0 +1,7 @@
+=================
+|| homebash.sh ||
+=================
+
+This is a bash script I made to run every time I open my terminal.
+For now, it does only simple things, like a welcome message and a
+ping test. But as my knowledge grows, more features will be added.
